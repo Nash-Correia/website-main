@@ -1,0 +1,47 @@
+.app-requests {
+  .content-box {
+    padding: 1rem;
+    // SUB TITLE
+    h3 {
+      @include font-family($font-main, 1em, $font-color-1, 500, 1);
+      text-align: right;
+      text-transform: uppercase;
+      margin: 0;
+    }
+    // CARD WRAP
+    .card-wrap {
+      margin-left: -0.2rem;
+      margin-right: -0.2rem;
+      text-align: center;
+      > div {
+        padding: 0 0.2rem;
+      }
+      h4 {
+        @include font-family($font-main, 0.9em, $font-color-2, 400, 1);
+        text-transform: uppercase;
+      }
+      .card-body {
+        padding: 0.8rem;
+      }
+    }
+    // REQUEST INFO
+    .request-info {
+      background-color: $grey-1;
+      p {
+        @include font-family($font-main, 1em, $font-color-1, 500, 1);
+        @include flex(center, space-between);
+        padding: 1.5rem 4rem;
+        margin: 0 auto;
+        @media (max-width: 1740px) {
+          padding: 1.5rem 2rem;
+        }
+        span {
+          color: $font-color-2;
+        }
+        &:first-child {
+          border-bottom: 1px solid $grey-2;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+    "kind": "collectionType",
+    "collectionName": "webinars",
+    "info": {
+        "name": "Webinars"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "date": {
+            "type": "date",
+            "required": true
+        },
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "entity": {
+            "type": "string"
+        },
+        "panelist": {
+            "type": "richtext"
+        },
+        "slides": {
+            "type": "string"
+        },
+        "recording": {
+            "type": "string"
+        },
+        "registrationLink": {
+            "type": "string"
+        }
+    }
+}

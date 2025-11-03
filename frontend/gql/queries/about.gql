@@ -1,0 +1,40 @@
+query {
+  aboutPage {
+    contentTitle
+    pageContent
+    policies {
+      id
+      title
+      description
+      file {
+        url
+      }
+    }
+    disclosures {
+      id
+      title
+      description
+      file {
+        url
+      }
+    }
+    management {
+      id
+      name
+      designation
+      description
+      image {
+        url
+      }
+    }
+    bod {
+      id
+      name
+      designation
+      description
+      image {
+        url
+      }
+    }
+  }
+}

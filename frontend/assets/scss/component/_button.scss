@@ -1,0 +1,19 @@
+// BOOTSTRAP BUTTONS
+.btn {
+  box-shadow: none !important;
+  border: 0;
+  padding: 0.5rem 1rem;
+  outline: none;
+  border: 0 !important;
+  border-radius: 0px 18px 18px 18px;
+  &.btn-primary {
+    background-color: $primary-color;
+    &.icon {
+      @include flex(center, center);
+    }
+    &:hover,
+    &:focus {
+      background-color: #1f6063;
+    }
+  }
+}

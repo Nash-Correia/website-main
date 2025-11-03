@@ -1,0 +1,41 @@
+.app-op {
+  padding: 2rem;
+  border-radius: 6px;
+  background-color: $secondary-color;
+  box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.41);
+  h3 {
+    @include font-family($font-main, 1em, white, 500, 1);
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  .table {
+    border: 0;
+    margin-bottom: 0;
+    thead {
+      th {
+        border: 0;
+        @include font-family($font-main, 0.9em, rgba(white, 0.6), 300, 1);
+        text-transform: uppercase;
+      }
+    }
+    tbody {
+      th {
+        border: 0;
+        @include font-family($font-main, 0.9em, white, 500, 1);
+      }
+      td {
+        border: 0;
+        @include font-family($font-main, 0.85em, rgba(white, 0.6), 300, 1);
+        padding-left: 2rem;
+        span {
+          display: block;
+          width: 39px;
+          height: 11px;
+          border-radius: 4px;
+          margin: 0 auto;
+          margin-left: -1rem;
+        }
+      }
+    }
+  }
+}

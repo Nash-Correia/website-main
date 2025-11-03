@@ -1,0 +1,28 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/voting-guidelines",
+            "handler": "voting-guidelines.find",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "PUT",
+            "path": "/voting-guidelines",
+            "handler": "voting-guidelines.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/voting-guidelines",
+            "handler": "voting-guidelines.delete",
+            "config": {
+                "policies": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+mutation (
+  $name: String!,
+  $email: String!,
+  $message:String!
+) {
+  createContactEnquiry(input: { data: {
+    name:$name,
+    email: $email,
+    message: $message
+  } }) {
+    contactEnquiry {
+      email,
+      name,
+      message
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Write your query or mutation here
+query ieCount($search: String = "", $category: [Int] = []) {
+  institutionalEyesConnection(
+    where: { tags: { title_contains: $search }, category: $category }
+  ) {
+    aggregate {
+      count
+    }
+  }
+}

@@ -1,0 +1,19 @@
+query pressReleases($start: Int = 0, $limit: Int = 10, $search: String = "") {
+  pressReleases(
+    start: $start
+    limit: $limit
+    where: { heading_contains: $search }
+    sort: "date:desc"
+  ) {
+    id
+    heading
+    body
+    image {
+      id
+      url
+    }
+    link
+    videoId
+    date
+  }
+}

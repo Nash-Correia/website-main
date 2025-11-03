@@ -1,0 +1,22 @@
+{
+    "kind": "collectionType",
+    "collectionName": "email_subscribers",
+    "info": {
+        "name": "Email Subscribers"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "email": {
+            "type": "email",
+            "private": false,
+            "required": true,
+            "unique": true
+        },
+        "submittedPage": {
+            "type": "string"
+        }
+    }
+}

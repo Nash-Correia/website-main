@@ -1,0 +1,9 @@
+query {
+  esgPage {
+    title
+    content
+    image {
+      url
+    }
+  }
+}

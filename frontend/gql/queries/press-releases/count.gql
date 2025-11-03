@@ -1,0 +1,8 @@
+# Write your query or mutation here
+query prCount($search: String = "") {
+  pressReleasesConnection(where: { heading_contains: $search }) {
+    aggregate {
+      count
+    }
+  }
+}

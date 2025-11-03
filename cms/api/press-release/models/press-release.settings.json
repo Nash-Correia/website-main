@@ -1,0 +1,35 @@
+{
+    "kind": "collectionType",
+    "collectionName": "press_releases",
+    "info": {
+        "name": "Press Release"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "heading": {
+            "type": "string"
+        },
+        "body": {
+            "type": "richtext"
+        },
+        "image": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["images", "videos"],
+            "plugin": "upload",
+            "required": false
+        },
+        "link": {
+            "type": "string"
+        },
+        "videoId": {
+            "type": "string"
+        },
+        "date": {
+            "type": "date"
+        }
+    }
+}

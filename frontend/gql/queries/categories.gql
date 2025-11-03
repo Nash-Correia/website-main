@@ -1,0 +1,10 @@
+query fetchCategories {
+  categories {
+    id
+    title
+    slug
+    institutional_eyes {
+      id
+    }
+  }
+}

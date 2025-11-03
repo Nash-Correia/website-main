@@ -1,0 +1,28 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/second-party-opinion",
+            "handler": "second-party-opinion.find",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "PUT",
+            "path": "/second-party-opinion",
+            "handler": "second-party-opinion.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/second-party-opinion",
+            "handler": "second-party-opinion.delete",
+            "config": {
+                "policies": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "kind": "singleType",
+    "collectionName": "second_party_opinions",
+    "info": {
+        "name": "Second Party Opinion"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "content": {
+            "type": "richtext"
+        },
+        "image": {
+            "collection": "file",
+            "via": "related",
+            "allowedTypes": ["images", "files", "videos"],
+            "plugin": "upload",
+            "required": false
+        }
+    }
+}

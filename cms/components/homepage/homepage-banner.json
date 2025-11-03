@@ -1,0 +1,25 @@
+{
+    "collectionName": "components_homepage_homepage_banners",
+    "info": {
+        "name": "HomepageBanner",
+        "icon": "align-center"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "link": {
+            "type": "string",
+            "required": true
+        },
+        "image": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["images"],
+            "plugin": "upload",
+            "required": true
+        }
+    }
+}

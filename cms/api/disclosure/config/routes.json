@@ -1,0 +1,52 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/disclosures",
+            "handler": "disclosure.find",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "GET",
+            "path": "/disclosures/count",
+            "handler": "disclosure.count",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "GET",
+            "path": "/disclosures/:id",
+            "handler": "disclosure.findOne",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "POST",
+            "path": "/disclosures",
+            "handler": "disclosure.create",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "PUT",
+            "path": "/disclosures/:id",
+            "handler": "disclosure.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/disclosures/:id",
+            "handler": "disclosure.delete",
+            "config": {
+                "policies": []
+            }
+        }
+    ]
+}

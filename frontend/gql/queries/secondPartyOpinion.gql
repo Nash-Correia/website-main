@@ -1,0 +1,9 @@
+query {
+  secondPartyOpinion {
+    title
+    content
+    image {
+      url
+    }
+  }
+}

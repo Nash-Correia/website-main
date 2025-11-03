@@ -1,0 +1,25 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/coverage-list",
+            "handler": "coverage-list.find"
+        },
+        {
+            "method": "PUT",
+            "path": "/coverage-list",
+            "handler": "coverage-list.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/coverage-list",
+            "handler": "coverage-list.delete",
+            "config": {
+                "policies": []
+            }
+        }
+    ]
+}

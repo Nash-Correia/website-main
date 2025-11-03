@@ -1,0 +1,10 @@
+mutation($email: String!, $submittedPage: String = "") {
+  createEmailSubscriber(
+    input: { data: { email: $email, submittedPage: $submittedPage } }
+  ) {
+    emailSubscriber {
+      email
+      submittedPage
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+    "kind": "singleType",
+    "collectionName": "home_pages",
+    "info": {
+        "name": "Home Page"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "banner_items": {
+            "collection": "institutional-eye"
+        },
+        "latest_items": {
+            "collection": "institutional-eye"
+        },
+        "institutional_eyes": {
+            "collection": "institutional-eye"
+        },
+        "news_items": {
+            "collection": "iias-in-news"
+        },
+        "linked_banner_items": {
+            "type": "component",
+            "repeatable": true,
+            "component": "homepage.homepage-banner"
+        }
+    }
+}

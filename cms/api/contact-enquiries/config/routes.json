@@ -1,0 +1,57 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/contact-enquiries",
+            "handler": "contact-enquiries.find",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "GET",
+            "path": "/contact-enquiries/count",
+            "handler": "contact-enquiries.count",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "GET",
+            "path": "/contact-enquiries/:id",
+            "handler": "contact-enquiries.findOne",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "POST",
+            "path": "/contact-enquiries/submit",
+            "handler": "contact-enquiries.create"
+        },
+        {
+            "method": "POST",
+            "path": "/contact-enquiries",
+            "handler": "contact-enquiries.create",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "PUT",
+            "path": "/contact-enquiries/:id",
+            "handler": "contact-enquiries.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/contact-enquiries/:id",
+            "handler": "contact-enquiries.delete",
+            "config": {
+                "policies": []
+            }
+        }
+    ]
+}

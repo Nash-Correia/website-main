@@ -1,0 +1,28 @@
+{
+    "kind": "singleType",
+    "collectionName": "esg_pages",
+    "info": {
+        "name": "ESG Page"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "content": {
+            "type": "richtext",
+            "required": true
+        },
+        "image": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["images"],
+            "plugin": "upload",
+            "required": true
+        }
+    }
+}

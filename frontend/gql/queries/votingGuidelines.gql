@@ -1,0 +1,7 @@
+query {
+  votingGuideline {
+    votingGuidelines {
+      url
+    }
+  }
+}

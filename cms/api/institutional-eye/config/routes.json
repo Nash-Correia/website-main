@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/institutional-eyes",
+      "handler": "institutional-eye.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/institutional-eyes/count",
+      "handler": "institutional-eye.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/institutional-eyes/:id",
+      "handler": "institutional-eye.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/institutional-eyes",
+      "handler": "institutional-eye.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/institutional-eyes/:id",
+      "handler": "institutional-eye.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/institutional-eyes/:id",
+      "handler": "institutional-eye.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

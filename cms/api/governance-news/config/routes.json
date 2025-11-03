@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/governance-news",
+      "handler": "governance-news.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/governance-news/count",
+      "handler": "governance-news.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/governance-news/:id",
+      "handler": "governance-news.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/governance-news",
+      "handler": "governance-news.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/governance-news/:id",
+      "handler": "governance-news.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/governance-news/:id",
+      "handler": "governance-news.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

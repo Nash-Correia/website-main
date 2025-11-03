@@ -1,0 +1,9 @@
+query governanceNews($start: Int = 0, $limit: Int = 3) {
+  governanceNews(start: $start, limit: $limit, sort: "publishedDate:desc") {
+    id
+    title
+    siteLink
+    siteName
+    publishedDate
+  }
+}

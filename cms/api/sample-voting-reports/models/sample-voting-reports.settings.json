@@ -1,0 +1,19 @@
+{
+    "kind": "singleType",
+    "collectionName": "sample_voting_reports",
+    "info": {
+        "name": "Sample Voting Reports"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "content": {
+            "type": "richtext"
+        }
+    }
+}

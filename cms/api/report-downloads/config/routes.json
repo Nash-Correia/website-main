@@ -1,0 +1,57 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/report-downloads",
+            "handler": "report-downloads.find",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "GET",
+            "path": "/report-downloads/count",
+            "handler": "report-downloads.count",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "GET",
+            "path": "/report-downloads/:id",
+            "handler": "report-downloads.findOne",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "POST",
+            "path": "/report-downloads",
+            "handler": "report-downloads.create",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "PUT",
+            "path": "/report-downloads/:id",
+            "handler": "report-downloads.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/report-downloads/:id",
+            "handler": "report-downloads.delete",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "POST",
+            "path": "/report-downloads/submit",
+            "handler": "report-downloads.create"
+        }
+    ]
+}

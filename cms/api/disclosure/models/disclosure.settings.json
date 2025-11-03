@@ -1,0 +1,28 @@
+{
+    "kind": "collectionType",
+    "collectionName": "disclosures",
+    "info": {
+        "name": "Disclosure"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "file": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["files"],
+            "plugin": "upload",
+            "required": false
+        },
+        "description": {
+            "type": "richtext",
+            "required": true
+        }
+    }
+}

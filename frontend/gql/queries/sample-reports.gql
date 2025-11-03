@@ -1,0 +1,6 @@
+query {
+  sampleVotingReport {
+    title
+    content
+  }
+}

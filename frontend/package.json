@@ -1,0 +1,71 @@
+{
+    "name": "iiasadvisory",
+    "version": "1.0.0",
+    "description": "IiAS has been at the forefront of driving the corporate governance agenda in the Indian capital markets",
+    "author": "pixeldust-in",
+    "private": true,
+    "scripts": {
+        "dev": "nuxt",
+        "build": "nuxt build",
+        "start": "nuxt start",
+        "generate": "nuxt generate"
+    },
+    "dependencies": {
+        "@fortawesome/fontawesome-svg-core": "^1.2.29",
+        "@fortawesome/free-brands-svg-icons": "^5.13.1",
+        "@fortawesome/free-solid-svg-icons": "^5.13.1",
+        "@fortawesome/vue-fontawesome": "^0.1.10",
+        "@nuxt/babel-preset-app": "^2.14.5",
+        "@nuxtjs/apollo": "^4.0.1-rc.3",
+        "@nuxtjs/axios": "^5.3.6",
+        "@nuxtjs/date-fns": "^1.4.0",
+        "@nuxtjs/device": "^1.2.7",
+        "@nuxtjs/dotenv": "^1.4.1",
+        "@nuxtjs/google-analytics": "^2.4.0",
+        "@nuxtjs/markdownit": "^1.2.10",
+        "@nuxtjs/pwa": "^3.0.0-0",
+        "@tailwindcss/typography": "^0.2.0",
+        "bootstrap-vue": "^2.15.0",
+        "core-js": "3",
+        "date-fns": "^2.16.1",
+        "dotenv": "^8.2.0",
+        "nuxt": "^2.0.0",
+        "nuxt-fontawesome": "^0.4.0",
+        "postcss-color-function": "^4.1.0",
+        "postcss-discard-comments": "^4.0.2",
+        "postcss-discard-empty": "^4.0.1",
+        "postcss-extend": "^1.0.5",
+        "postcss-import": "^12.0.1",
+        "postcss-mixins": "^6.2.3",
+        "postcss-nested": "^4.2.1",
+        "postcss-simple-vars": "^5.0.2",
+        "qs": "^6.11.2",
+        "vue-slick-carousel": "^1.0.6",
+        "vue-smooth-scroll": "^1.0.13",
+        "vue-social-sharing": "^3.0.0-beta.11",
+        "vue-tweet-embed": "^2.4.0",
+        "vue-youtube-embed": "^2.2.2",
+        "vue2-perfect-scrollbar": "^1.5.0"
+    },
+    "devDependencies": {
+        "@nuxtjs/fontawesome": "^1.1.2",
+        "@nuxtjs/tailwindcss": "^3.0.2",
+        "eslint-config-prettier": "^4.1.0",
+        "eslint-plugin-prettier": "^3.0.1",
+        "husky": "^4.2.5",
+        "node-sass": "^4.14.1",
+        "prettier": "^1.16.4",
+        "pretty-quick": "^2.0.1",
+        "pug": "^3.0.0",
+        "pug-plain-loader": "^1.0.0",
+        "sass-loader": "^9.0.2"
+    },
+    "husky": {
+        "hooks": {
+            "pre-commit": "pretty-quick --staged"
+        }
+    },
+    "lint-staged": {
+        "*.{vue,js,json}": ["prettier --write"]
+    }
+}

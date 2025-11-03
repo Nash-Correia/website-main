@@ -1,0 +1,20 @@
+{
+    "kind": "singleType",
+    "collectionName": "voting_guidelines",
+    "info": {
+        "name": "Voting Guidelines"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "votingGuidelines": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["files"],
+            "plugin": "upload",
+            "required": true
+        }
+    }
+}

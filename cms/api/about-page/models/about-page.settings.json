@@ -1,0 +1,34 @@
+{
+    "kind": "singleType",
+    "collectionName": "about_pages",
+    "info": {
+        "name": "About Page"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "contentTitle": {
+            "type": "string",
+            "default": "Who We Are",
+            "required": true
+        },
+        "pageContent": {
+            "type": "richtext",
+            "required": true
+        },
+        "policies": {
+            "collection": "policy"
+        },
+        "disclosures": {
+            "collection": "disclosure"
+        },
+        "management": {
+            "collection": "team-member"
+        },
+        "bod": {
+            "collection": "team-member"
+        }
+    }
+}

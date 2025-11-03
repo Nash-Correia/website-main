@@ -1,0 +1,49 @@
+{
+    "kind": "collectionType",
+    "collectionName": "institutional_eyes",
+    "info": {
+        "name": "Institutional Eye"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "category": {
+            "model": "category",
+            "via": "institutional_eyes"
+        },
+        "content": {
+            "type": "richtext",
+            "required": true
+        },
+        "slug": {
+            "type": "uid",
+            "targetField": "title"
+        },
+        "published": {
+            "type": "boolean"
+        },
+        "tags": {
+            "collection": "tags",
+            "via": "institutional_eyes"
+        },
+        "publishedDate": {
+            "type": "date",
+            "required": false
+        },
+        "excerpt": {
+            "type": "text"
+        },
+        "image": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["images"],
+            "plugin": "upload"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "kind": "collectionType",
+    "collectionName": "policies",
+    "info": {
+        "name": "Policy"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text",
+            "required": true
+        },
+        "file": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["files"],
+            "plugin": "upload"
+        }
+    }
+}

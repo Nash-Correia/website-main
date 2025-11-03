@@ -1,0 +1,29 @@
+{
+    "kind": "singleType",
+    "collectionName": "coverage_lists",
+    "info": {
+        "name": "Coverage List"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "page_title": {
+            "type": "string"
+        },
+        "title": {
+            "type": "string"
+        },
+        "description": {
+            "type": "richtext"
+        },
+        "coverageFile": {
+            "model": "file",
+            "via": "related",
+            "allowedTypes": ["files"],
+            "plugin": "upload",
+            "required": false
+        }
+    }
+}

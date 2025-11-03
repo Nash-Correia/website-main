@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/iias-in-news",
+      "handler": "iias-in-news.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/iias-in-news/count",
+      "handler": "iias-in-news.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/iias-in-news/:id",
+      "handler": "iias-in-news.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/iias-in-news",
+      "handler": "iias-in-news.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/iias-in-news/:id",
+      "handler": "iias-in-news.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/iias-in-news/:id",
+      "handler": "iias-in-news.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

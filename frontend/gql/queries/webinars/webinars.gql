@@ -1,0 +1,21 @@
+query webinars(
+  $start: Int = 0
+  $limit: Int = 3
+  $sort: String = "date:asc"
+  $startDate: String = "1971-01-01"
+  $endDate: String = "2100-01-01"
+) {
+  webinars(
+    start: $start
+    limit: $limit
+    sort: $sort
+    where: { date_gte: $startDate, date_lt: $endDate }
+  ) {
+    id
+    date
+    title
+    registrationLink
+    slides
+    recording
+  }
+}

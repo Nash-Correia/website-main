@@ -1,0 +1,28 @@
+{
+    "kind": "collectionType",
+    "collectionName": "iias_in_news",
+    "info": {
+        "name": "IIAS in the News"
+    },
+    "options": {
+        "increments": true,
+        "timestamps": true
+    },
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "publishedDate": {
+            "type": "date"
+        },
+        "siteName": {
+            "type": "string",
+            "required": true
+        },
+        "siteLink": {
+            "type": "string",
+            "required": true
+        }
+    }
+}

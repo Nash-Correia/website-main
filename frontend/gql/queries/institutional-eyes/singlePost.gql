@@ -1,0 +1,17 @@
+query institutionalEyeSingle($slug: String!) {
+  institutionalEyeBySlug(slug:$slug) {
+    id
+    title
+    slug
+    publishedDate
+    excerpt
+    content
+    image {
+      url
+    }
+     tags {
+      id
+      title
+    }
+  }
+}

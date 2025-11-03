@@ -1,0 +1,28 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/sample-voting-reports",
+            "handler": "sample-voting-reports.find",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "PUT",
+            "path": "/sample-voting-reports",
+            "handler": "sample-voting-reports.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/sample-voting-reports",
+            "handler": "sample-voting-reports.delete",
+            "config": {
+                "policies": []
+            }
+        }
+    ]
+}

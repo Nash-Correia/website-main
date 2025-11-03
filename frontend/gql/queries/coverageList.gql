@@ -1,0 +1,10 @@
+query {
+  coverageList {
+    page_title
+    title
+    description
+    coverageFile {
+      url
+    }
+  }
+}

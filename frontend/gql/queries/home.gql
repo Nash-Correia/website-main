@@ -1,0 +1,45 @@
+query {
+  homePage {
+    banner_items(sort: "publishedDate:desc") {
+      id
+      title
+      publishedDate
+      slug
+      image {
+        url
+      }
+    }
+    latest_items {
+      id
+      title
+      content
+      slug
+      image {
+        url
+      }
+    }
+    institutional_eyes(sort: "publishedDate:desc") {
+      id
+      title
+      content
+      slug
+      image {
+        url
+      }
+    }
+    news_items(sort: "publishedDate:desc") {
+      title
+      siteName
+      publishedDate
+      siteLink
+    }
+    linked_banner_items {
+      id
+      title
+      link
+      image {
+        url
+      }
+    }
+  }
+}

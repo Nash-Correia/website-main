@@ -1,0 +1,28 @@
+{
+    "routes": [
+        {
+            "method": "GET",
+            "path": "/esg-page",
+            "handler": "esg-page.find",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "PUT",
+            "path": "/esg-page",
+            "handler": "esg-page.update",
+            "config": {
+                "policies": []
+            }
+        },
+        {
+            "method": "DELETE",
+            "path": "/esg-page",
+            "handler": "esg-page.delete",
+            "config": {
+                "policies": []
+            }
+        }
+    ]
+}

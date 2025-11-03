@@ -1,0 +1,10 @@
+query webinarsCount(
+  $startDate: String = "1971-01-01"
+  $endDate: String = "2100-01-01"
+) {
+  webinarsConnection(where: { date_gte: $startDate, date_lt: $endDate }) {
+    aggregate {
+      count
+    }
+  }
+}
